@@ -37,7 +37,7 @@ final Tankerkoenig.Api api = new Tankerkoenig.ApiBuilder()
 
 ## API Calls (Full examples)
 
-** List of Gas Stations **
+**List of Gas Stations**
 ```java
 final StationListResult result = api.list(53.0, 13.0)
       .setSorting(StationListRequest.SortingRequestType.PRICE)
@@ -46,13 +46,13 @@ final StationListResult result = api.list(53.0, 13.0)
       .execute();
 ```
 
-** Detail Information of a Gas Station **
+**Detail Information of a Gas Station**
 ```java
 final StationDetailResult result = api.detail("e1a15081-25a3-9107-e040-0b0a3dfe563c")
       .execute();
 ```
 
-** Fetch prices for the given Station IDs **
+**Fetch prices for the given Station IDs**
 ```java
 final PricesResult result = api.prices()
       .addId("e1a15081-25a3-9107-e040-0b0a3dfe563c") //using a single ID
@@ -61,7 +61,7 @@ final PricesResult result = api.prices()
       .execute();
 ```
 
-** Invoke a data correction request **
+**Invoke a data correction request**
 ```java
 final CorrectionResult result = api.correction("e1a15081-25a3-9107-e040-0b0a3dfe563c", CorrectionRequest.Type.WRONG_PRICE_E5)
       .setCorrectionValue("1.29")
