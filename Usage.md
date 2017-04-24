@@ -20,7 +20,7 @@ Api api = new Tankerkoenig.ApiBuilder()
 
 **Build API using a custom ClientExecutor**
 
-Internally, [OkHttp Client][okhttp] is used for request execution. It will use the default configuration. If you wish to use another client or need some special configuration, all you have is to implement the _ClientExecutor_ interface yourself and implement the required methods or use the existing _OkHttp3ClientExecutor_ and pass your own OkHttp Client instance into it. Then you have to pass your instance to the builder:
+Internally, [OkHttp Client][okhttp] is used for request execution. It will use the default configuration. If you wish to use another client or need some special configuration, all you have is to implement the ``ClientExecutor`` interface yourself and implement the required methods or use the existing ``OkHttp3ClientExecutor`` and pass your own ``OkHttpClient`` instance into it. Then you have to pass your instance to the builder:
 
 ```java
 OkHttpClient client = new OkHttpClient.Builder()
